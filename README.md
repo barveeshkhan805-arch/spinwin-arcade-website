@@ -5,9 +5,9 @@ Official website source for **SpinWin Arcade**, developed by **GenZ Softworks**.
 ## Pages
 
 - `/` — Home, app and gameplay overview
-- `/privacy/` — Privacy policy (review draft)
-- `/terms/` — Terms of use (review draft)
-- `/account-deletion/` — Account deletion request instructions
+- `/privacy.html` — Privacy policy (review draft)
+- `/terms.html` — Terms of use (review draft)
+- `/account-deletion.html` — Account deletion request instructions
 
 ## Technology and hosting
 
