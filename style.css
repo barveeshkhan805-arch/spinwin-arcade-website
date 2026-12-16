@@ -168,3 +168,49 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 @media(max-width:850px){.home .hero{grid-template-columns:1fr;padding:40px 0}.hero-visual{transform:none}.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:start;flex-direction:column;gap:10px}}
 @media(max-width:480px){header{gap:14px}header nav{order:3;width:100%;gap:18px}.game-grid{grid-template-columns:1fr}.home section:not(.hero):not(.launch){padding:46px 0}.hero-copy p{font-size:16px}.visual-bottom{font-size:8px}article:not(.game){margin:20px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.game,.btn,.card{transition:none}.reveal{opacity:1;transform:none;transition:none}}
+
+/* ── Phones & gallery ─────────────────────────────────────────── */
+.hd-right{display:flex;align-items:center;gap:10px}
+.lang{font:inherit;font-size:12px;font-weight:800;letter-spacing:.04em;color:var(--aub);background:var(--ice-hi);border:1.5px solid var(--ice-line);border-radius:99px;padding:8px 14px;cursor:pointer;transition:border-color .2s,background .2s}
+.lang:hover{border-color:var(--aub);background:#fff}
+.phone{position:relative;margin:0;border-radius:34px;padding:7px;background:linear-gradient(160deg,#3d2254,#120719);border:1px solid var(--aub-line);box-shadow:0 30px 50px #2a123845,inset 0 1px 0 #ffffff22}
+.phone img{display:block;width:100%;height:auto;border-radius:27px;background:#0e0615;aspect-ratio:576/1224;object-fit:cover}
+.phone::before{content:"";position:absolute;top:13px;left:50%;width:30%;height:5px;border-radius:9px;background:#0b0412aa;transform:translateX(-50%);z-index:2;opacity:.6}
+
+.phones{position:relative;display:flex;justify-content:center;align-items:center;padding:24px 0 44px}
+.phones .phone{width:clamp(150px,19vw,250px)}
+.phones .back{transform:translate(18px,28px) rotate(-7deg);z-index:1;filter:saturate(.92)}
+.phones .front{transform:translate(-18px,-10px) rotate(5deg);z-index:2;box-shadow:0 40px 70px #2a12386b}
+.phones-note{position:absolute;bottom:2px;left:0;right:0;text-align:center;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.14em}
+.phones::before{content:"";position:absolute;inset:6% 6%;background:radial-gradient(closest-side,#f5a51638,transparent 72%);z-index:0}
+
+.shots-sec{padding-top:56px}
+.shots{display:flex;justify-content:center;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px var(--pad) 28px;margin-inline:calc(var(--pad)*-1);scrollbar-width:thin}
+.shot{margin:0;flex:0 0 min(218px,62vw);scroll-snap-align:center}
+.shot .phone{transition:transform .3s,box-shadow .3s}
+.shot:hover .phone{transform:translateY(-6px);box-shadow:0 36px 60px #2a123855}
+.shot figcaption{padding:14px 6px 0;display:flex;flex-direction:column;gap:2px}
+.shot figcaption small{font-size:10px;font-weight:800;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.shot figcaption b{font-size:18px;color:var(--aub)}
+.shot figcaption span{font-size:13px;line-height:1.5;color:var(--muted)}
+@media(max-width:1100px){.shots{justify-content:flex-start}}
+
+/* FAQ */
+.faq{max-width:820px;display:grid;gap:10px}
+.faq details{background:var(--ice-hi);border:1px solid var(--ice-line);border-radius:16px;padding:0 22px;transition:border-color .2s,box-shadow .2s}
+.faq details[open]{border-color:var(--gold);box-shadow:0 14px 30px #2a123818}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;color:var(--aub);padding:18px 0;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;font-weight:400;color:var(--aub-mid);line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 18px}
+#studio .section-head{margin-bottom:0}.home #studio{padding:30px 0 20px}.home #faq{padding-top:40px}
+
+/* Tamil typography */
+html[lang=ta] .home h1,html[lang=ta] .home h2{font-family:system-ui,"Noto Sans Tamil","Latha",sans-serif;text-transform:none;line-height:1.18;letter-spacing:0}
+html[lang=ta] .home h1{font-size:clamp(38px,6vw,84px)}
+html[lang=ta] .home h2{font-size:clamp(30px,4.2vw,52px)}
+html[lang=ta] .btn,html[lang=ta] .tag{letter-spacing:.02em}
+
+@media(max-width:850px){.phones{padding-top:10px}.phones .phone{width:clamp(130px,36vw,220px)}}
+@media(prefers-reduced-motion:reduce){.shot .phone{transition:none}}
